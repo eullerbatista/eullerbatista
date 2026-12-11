@@ -9,28 +9,31 @@
   <img alt="Aberto a vagas" src="https://img.shields.io/badge/Aberto_a-vagas_júnior-58a6ff?style=for-the-badge" />
 </p>
 
-## 👋 Sobre mim
+## Sobre mim
 
-Sou desenvolvedor back-end júnior e estudo Engenharia de Computação na **UNIVESP**. Hoje trabalho como Analista de Suporte Técnico N2 em telecom. Lá eu investigo a causa raiz de falhas em redes FTTH, leio indicadores e documento as soluções, e levo essa mesma rotina de diagnóstico para o código.
+**Objetivo:** Desenvolvedor Back-end Júnior
 
-- 🎯 Busco minha primeira vaga como **desenvolvedor back-end** ou **de sistemas**.
-- 🛠️ Trabalho com **Node.js/Express**, **Java** e bancos relacionais: **PostgreSQL**, **MySQL** e **SQLite**.
-- 🤖 Desenvolvo com IA, usando o **Claude Code** como par de programação. Eu defino o problema e a arquitetura, reviso o código gerado e testo o resultado.
-- 📚 Estou estudando **C# e ASP.NET** (APIs REST e microsserviços).
+Sou estudante de Engenharia de Computação na UNIVESP e tenho forte atuação com Node.js, APIs REST e bancos de dados relacionais. Antes de programar, passei anos no suporte técnico: hoje sou Analista de Suporte N2 em uma provedora de internet, onde investigo falhas em redes FTTH até achar a causa raiz. Esse hábito de diagnosticar antes de mexer é o que mais levo para o código.
 
-## 🚀 Projetos em destaque
+- Desenvolvo APIs REST com Node.js e Express, com autenticação JWT e OAuth 2.0.
+- Modelo e consulto bancos PostgreSQL, MySQL e SQLite, usando Sequelize como ORM.
+- Uso Git e GitHub no dia a dia e publico em Linux, Netlify e VPS com PM2.
+- Programo com IA, tendo o Claude Code como par de programação: eu defino o problema e a arquitetura, reviso o código e testo cada entrega.
+- Estudo Java, C# e ASP.NET para ampliar a base em back-end.
+
+## Projetos em destaque
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/eullerbatista/Studio-Dantas"><img src="assets/studio-dantas.jpg" alt="Tela de agendamento do Studio Dantas" /></a>
-      <h3>✂️ <a href="https://github.com/eullerbatista/Studio-Dantas">Studio Dantas</a></h3>
-      <p>Sistema de agendamento online para um salão de beleza real, que antes controlava a agenda à mão.</p>
+      <h3><a href="https://github.com/eullerbatista/Studio-Dantas">Studio Dantas</a></h3>
+      <p>Um salão de beleza de verdade controlava a agenda à mão e por mensagens. Desenvolvi o sistema de agendamento online que organiza esses horários.</p>
       <ul>
-        <li>API REST com cerca de 20 rotas, organizada em controllers, middlewares e services</li>
-        <li>PostgreSQL (Supabase) com índice único que impede dois agendamentos no mesmo horário</li>
-        <li>Autenticação JWT com papéis, login Google (OAuth 2.0), Gmail API e Google Calendar</li>
-        <li>Painel com faturamento, ticket médio e exportação CSV</li>
+        <li>Desenvolvi uma API REST com cerca de 20 rotas, separada em controllers, middlewares e services.</li>
+        <li>Modelei o banco PostgreSQL (Supabase) com um índice único que impede dois agendamentos no mesmo horário.</li>
+        <li>Implementei autenticação JWT com papéis, login com Google (OAuth 2.0), troca de senha pela Gmail API e sincronização com o Google Calendar.</li>
+        <li>Criei um painel para a dona do salão com faturamento, ticket médio e exportação em CSV.</li>
       </ul>
       <p>
         <img src="https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white" />
@@ -42,13 +45,13 @@ Sou desenvolvedor back-end júnior e estudo Engenharia de Computação na **UNIV
     </td>
     <td width="50%" valign="top">
       <img src="assets/autovagas.jpg" alt="Tela de cadastro de vaga do AutoVagas" />
-      <h3>🔎 AutoVagas <sub><sup>(código privado)</sup></sub></h3>
-      <p>Aplicação web que organiza a busca de emprego, desde encontrar a vaga até a candidatura.</p>
+      <h3>AutoVagas <sub><sup>(código privado)</sup></sub></h3>
+      <p>Criei esta ferramenta para organizar a minha própria busca de emprego, da vaga encontrada até a candidatura.</p>
       <ul>
-        <li>Integra as APIs públicas de vagas da Gupy, do Greenhouse e do Lever</li>
-        <li>Calcula uma nota de aderência e filtra por cidade, modelo de trabalho e contrato</li>
-        <li>Usa a API do Claude com saídas estruturadas (JSON Schema) para analisar a vaga e gerar currículo em DOCX e PDF</li>
-        <li>Preenche formulários com Playwright, mas sempre para antes do envio, para revisão humana</li>
+        <li>Integrei as APIs públicas de vagas da Gupy, do Greenhouse e do Lever, guardando tudo em SQLite.</li>
+        <li>Construí uma nota de aderência e filtros por cidade, modelo de trabalho e tipo de contrato.</li>
+        <li>Usei a API do Claude com saídas estruturadas (JSON Schema) para analisar cada vaga e gerar um currículo adaptado em DOCX e PDF.</li>
+        <li>Automatizei o preenchimento de formulários com Playwright, sempre parando antes do envio para eu revisar.</li>
       </ul>
       <p>
         <img src="https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white" />
@@ -61,13 +64,13 @@ Sou desenvolvedor back-end júnior e estudo Engenharia de Computação na **UNIV
   <tr>
     <td width="50%" valign="top">
       <img src="assets/banana-clash.jpg" alt="Campo de batalha do Banana Clash" />
-      <h3>🍌 Banana Clash <sub><sup>(código privado)</sup></sub></h3>
-      <p>Jogo 3D cooperativo de defesa por ondas, feito em Godot 4.</p>
+      <h3>Banana Clash <sub><sup>(código privado)</sup></sub></h3>
+      <p>Um jogo 3D cooperativo de defesa por ondas, feito em Godot 4. Foi onde mais pratiquei arquitetura, testes e rede.</p>
       <ul>
-        <li>Multijogador em rede local (cooperativo e um contra um) e rival controlado por IA</li>
-        <li>Dez personagens jogáveis, oito tipos de inimigo, chefe em fases e 25 ondas</li>
-        <li>Testes automáticos e um piloto automático que simula partidas para ajustar o balanceamento</li>
-        <li>Instaladores para Windows e Linux, com atualização por patches</li>
+        <li>Implementei multijogador em rede local, cooperativo e um contra um, e um rival controlado por IA.</li>
+        <li>Escrevi o documento de design e coordenei dez personagens, oito tipos de inimigo, um chefe em fases e 25 ondas.</li>
+        <li>Criei testes automáticos e um piloto automático que joga partidas inteiras, usado para ajustar o balanceamento.</li>
+        <li>Publiquei instaladores para Windows e Linux, com atualização por patches.</li>
       </ul>
       <p>
         <img src="https://img.shields.io/badge/Godot_4-478CBF?logo=godotengine&logoColor=white" />
@@ -76,12 +79,12 @@ Sou desenvolvedor back-end júnior e estudo Engenharia de Computação na **UNIV
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>📻 <a href="https://github.com/eullerbatista/radiobot-discord">Rádio Mix FM: bot para Discord</a></h3>
-      <p>Bot que transmite uma rádio ao vivo, 24 horas por dia, em canais de voz do Discord.</p>
+      <h3><a href="https://github.com/eullerbatista/radiobot-discord">Rádio Mix FM: bot para Discord</a></h3>
+      <p>Um bot que deixa uma rádio tocando ao vivo, 24 horas por dia, nos canais de voz de um servidor do Discord.</p>
       <ul>
-        <li>Pipeline de áudio: stream AAC, conversão para PCM 48 kHz com FFmpeg e codificação Opus</li>
-        <li>Reconexão automática e logs para diagnosticar falhas</li>
-        <li>Publicado em VPS Linux com PM2, com documentação de deploy</li>
+        <li>Montei o pipeline de áudio: stream AAC, conversão para PCM 48 kHz com FFmpeg e codificação Opus.</li>
+        <li>Implementei reconexão automática e logs para diagnosticar quedas.</li>
+        <li>Publiquei em uma VPS Linux com PM2 e documentei o deploy.</li>
       </ul>
       <p>
         <img src="https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white" />
@@ -95,14 +98,14 @@ Sou desenvolvedor back-end júnior e estudo Engenharia de Computação na **UNIV
 
 ### Outros projetos
 
-| Projeto | O que é | Stack |
+| Projeto | O que fiz | Tecnologias |
 |---|---|---|
-| [Sistema de Agendamento Clínico](https://github.com/eullerbatista/projeto_univesp) | Projeto Integrador I da UNIVESP, em dupla: API REST com CRUD completo e quatro tabelas relacionadas | Node.js · Express · Sequelize · SQLite |
-| [Calculadora de IP](https://github.com/eullerbatista/calculadora-ip) | Calcula quantos hosts cabem num endereçamento IP | Node.js · JavaScript |
-| [Desafio Target Sistemas](https://github.com/eullerbatista/desafio-targetsistemas) | Três exercícios práticos de um processo seletivo | Node.js |
-| [REST com ASP.NET 10](https://github.com/eullerbatista/rest-with-asp-net-10-erudio) | Estudos de API REST em C# | C# · ASP.NET |
+| [Sistema de Agendamento Clínico](https://github.com/eullerbatista/projeto_univesp) | Desenvolvi em dupla, no Projeto Integrador I da UNIVESP, uma API REST com CRUD completo e quatro tabelas relacionadas | Node.js · Express · Sequelize · SQLite |
+| [Calculadora de IP](https://github.com/eullerbatista/calculadora-ip) | Criei uma calculadora que mostra quantos hosts cabem num endereçamento IP | Node.js · JavaScript |
+| [Desafio Target Sistemas](https://github.com/eullerbatista/desafio-targetsistemas) | Resolvi os três exercícios práticos de um processo seletivo | Node.js |
+| [REST com ASP.NET 10](https://github.com/eullerbatista/rest-with-asp-net-10-erudio) | Pratiquei a construção de APIs REST em C# | C# · ASP.NET |
 
-## 🧰 Tecnologias
+## Tecnologias
 
 <p>
   <img src="https://skillicons.dev/icons?i=nodejs,express,js,ts,java,spring,postgres,mysql,sqlite,vue,html,css&perline=12" alt="Linguagens e frameworks" />
@@ -111,7 +114,7 @@ Sou desenvolvedor back-end júnior e estudo Engenharia de Computação na **UNIV
   <img src="https://skillicons.dev/icons?i=git,github,linux,cs,dotnet,godot,blender,vscode&perline=12" alt="Ferramentas" />
 </p>
 
-## 📊 No GitHub
+## Atividade no GitHub
 
 <p>
   <img src="assets/stats.svg" width="49%" alt="Atividade no GitHub" />
