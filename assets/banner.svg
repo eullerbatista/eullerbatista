@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Euller Batista, Desenvolvedor Back-end Júnior">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Euller Batista, Desenvolvedor Back-end">
   <defs>
     <linearGradient id="fundo" gradientUnits="userSpaceOnUse" x1="150" y1="450" x2="1050" y2="-150">
       <stop offset="0" stop-color="#681aa2"/>
@@ -21,7 +21,7 @@
   <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
     <text x="90" y="118" font-size="20" fill="#e6edf3" fill-opacity="0.8" letter-spacing="3">OLÁ, EU SOU</text>
     <text x="88" y="172" font-size="54" font-weight="700" fill="#f0f6fc">Euller Batista</text>
-    <text x="90" y="212" font-size="24" fill="url(#destaque)" font-weight="600">Desenvolvedor Back-end Júnior</text>
+    <text x="90" y="212" font-size="24" fill="url(#destaque)" font-weight="600">Desenvolvedor Back-end</text>
   </g>
 
   <g font-family="Consolas, 'Courier New', monospace" font-size="17">

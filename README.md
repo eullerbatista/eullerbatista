@@ -1,17 +1,17 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Euller Batista, Desenvolvedor Back-end Júnior" />
+  <img src="assets/banner.svg" width="100%" alt="Euller Batista, Desenvolvedor Back-end" />
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/euller-batista"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-euller--batista-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:eullersb@hotmail.com"><img alt="E-mail" src="https://img.shields.io/badge/E--mail-eullersb%40hotmail.com-D14836?style=for-the-badge&logo=maildotru&logoColor=white" /></a>
   <img alt="Marília-SP" src="https://img.shields.io/badge/Marília--SP-Brasil-3fb950?style=for-the-badge&logo=googlemaps&logoColor=white" />
-  <img alt="Aberto a vagas" src="https://img.shields.io/badge/Aberto_a-vagas_júnior-58a6ff?style=for-the-badge" />
+  <img alt="Aberto a vagas" src="https://img.shields.io/badge/Aberto_a-novas_oportunidades-58a6ff?style=for-the-badge" />
 </p>
 
 ## Sobre mim
 
-**Objetivo:** Desenvolvedor Back-end Júnior
+**Objetivo:** Desenvolvedor Back-end
 
 Sou estudante de Engenharia de Computação na UNIVESP e tenho forte atuação com Node.js, APIs REST e bancos de dados relacionais. Antes de programar, passei anos no suporte técnico: hoje sou Analista de Suporte N2 em uma provedora de internet, onde investigo falhas em redes FTTH até achar a causa raiz. Esse hábito de diagnosticar antes de mexer é o que mais levo para o código.
 
