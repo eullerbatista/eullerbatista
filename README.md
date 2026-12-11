@@ -110,3 +110,10 @@ Sou desenvolvedor back-end júnior e estudo Engenharia de Computação na **UNIV
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,linux,cs,dotnet,godot,blender,vscode&perline=12" alt="Ferramentas" />
 </p>
+
+## 📊 No GitHub
+
+<p>
+  <img src="assets/stats.svg" width="49%" alt="Atividade no GitHub" />
+  <img src="assets/linguagens.svg" width="49%" alt="Linguagens nos repositórios públicos" />
+</p>

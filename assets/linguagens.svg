@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="200" viewBox="0 0 440 200">
+  <rect x="0.5" y="0.5" width="439" height="199" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <text x="24" y="38" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#58a6ff">Linguagens nos repositórios públicos</text>
+  <clipPath id="b"><rect x="24" y="56" width="392" height="10" rx="5"/></clipPath>
+  <g clip-path="url(#b)">
+  <rect x="24.0" y="56" width="184.6" height="10" fill="#41b883"/>
+  <rect x="208.6" y="56" width="166.6" height="10" fill="#f1e05a"/>
+  <rect x="375.3" y="56" width="22.0" height="10" fill="#3178c6"/>
+  <rect x="397.3" y="56" width="10.2" height="10" fill="#e34c26"/>
+  <rect x="407.5" y="56" width="5.3" height="10" fill="#663399"/>
+  <rect x="412.8" y="56" width="3.2" height="10" fill="#7355dd"/>
+  </g>
+  <circle cx="30" cy="93" r="6" fill="#41b883"/>
+  <text x="44" y="98" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9">Vue <tspan fill="#8b949e">47.1%</tspan></text>
+  <circle cx="230" cy="93" r="6" fill="#f1e05a"/>
+  <text x="244" y="98" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9">JavaScript <tspan fill="#8b949e">42.5%</tspan></text>
+  <circle cx="30" cy="125" r="6" fill="#3178c6"/>
+  <text x="44" y="130" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9">TypeScript <tspan fill="#8b949e">5.6%</tspan></text>
+  <circle cx="230" cy="125" r="6" fill="#e34c26"/>
+  <text x="244" y="130" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9">HTML <tspan fill="#8b949e">2.6%</tspan></text>
+  <circle cx="30" cy="157" r="6" fill="#663399"/>
+  <text x="44" y="162" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9">CSS <tspan fill="#8b949e">1.4%</tspan></text>
+  <circle cx="230" cy="157" r="6" fill="#7355dd"/>
+  <text x="244" y="162" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9">C# <tspan fill="#8b949e">0.8%</tspan></text>
+</svg>
